@@ -18,7 +18,7 @@ I believe in continuous learning, independent thinking, and turning innovative i
 
 ## 🚀 What I'm Working On
 
-### 📊 TradinUp Technologies
+### 📊 TradinUp 
 
 Building **TradinUp**, an AI-powered trading technology initiative focused on bringing advanced market intelligence, systematic trading strategies, and intelligent automation into one ecosystem.
 
