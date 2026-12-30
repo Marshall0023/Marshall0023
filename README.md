@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm Vinayak Kanchagar (Marshall) - I like this name 😄
+# Hey there! 👋 I'm Vinayak Kanchagar 😎 (Marshall) - I like this name btw 😄
 
 ### 💻 Software Developer | 📈 Independent Trader | 🌍 Travel Technology Enthusiast | 🚀 Founder – TradinUp
 
